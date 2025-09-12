@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/aggarwal-navya/Leetcode/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/aggarwal-navya/Leetcode/tree/master/0258-add-digits) |
 | [1440-convert-integer-to-the-sum-of-two-no-zero-integers](https://github.com/aggarwal-navya/Leetcode/tree/master/1440-convert-integer-to-the-sum-of-two-no-zero-integers) |
+| [3462-vowels-game-in-a-string](https://github.com/aggarwal-navya/Leetcode/tree/master/3462-vowels-game-in-a-string) |
 ## String
 |  |
 | ------- |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/aggarwal-navya/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0067-add-binary](https://github.com/aggarwal-navya/Leetcode/tree/master/0067-add-binary) |
 | [0344-reverse-string](https://github.com/aggarwal-navya/Leetcode/tree/master/0344-reverse-string) |
+| [3462-vowels-game-in-a-string](https://github.com/aggarwal-navya/Leetcode/tree/master/3462-vowels-game-in-a-string) |
 ## Trie
 |  |
 | ------- |
@@ -62,4 +64,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/aggarwal-navya/Leetcode/tree/master/0258-add-digits) |
+## Brainteaser
+|  |
+| ------- |
+| [3462-vowels-game-in-a-string](https://github.com/aggarwal-navya/Leetcode/tree/master/3462-vowels-game-in-a-string) |
+## Game Theory
+|  |
+| ------- |
+| [3462-vowels-game-in-a-string](https://github.com/aggarwal-navya/Leetcode/tree/master/3462-vowels-game-in-a-string) |
 <!---LeetCode Topics End-->
