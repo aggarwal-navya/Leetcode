@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/aggarwal-navya/Leetcode/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/aggarwal-navya/Leetcode/tree/master/0013-roman-to-integer) |
+| [3872-find-most-frequent-vowel-and-consonant](https://github.com/aggarwal-navya/Leetcode/tree/master/3872-find-most-frequent-vowel-and-consonant) |
 ## Math
 |  |
 | ------- |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/aggarwal-navya/Leetcode/tree/master/0067-add-binary) |
 | [0344-reverse-string](https://github.com/aggarwal-navya/Leetcode/tree/master/0344-reverse-string) |
 | [3462-vowels-game-in-a-string](https://github.com/aggarwal-navya/Leetcode/tree/master/3462-vowels-game-in-a-string) |
+| [3872-find-most-frequent-vowel-and-consonant](https://github.com/aggarwal-navya/Leetcode/tree/master/3872-find-most-frequent-vowel-and-consonant) |
 ## Trie
 |  |
 | ------- |
@@ -72,4 +74,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3462-vowels-game-in-a-string](https://github.com/aggarwal-navya/Leetcode/tree/master/3462-vowels-game-in-a-string) |
+## Counting
+|  |
+| ------- |
+| [3872-find-most-frequent-vowel-and-consonant](https://github.com/aggarwal-navya/Leetcode/tree/master/3872-find-most-frequent-vowel-and-consonant) |
 <!---LeetCode Topics End-->
