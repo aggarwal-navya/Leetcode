@@ -1,4 +1,9 @@
 class Solution:
     def isPalindrome(self, x: int) -> bool:
-        x_str=str(x)
-        return x_str[0:] == x_str[::-1]
+        result=0
+        num=x
+        while(num>0):
+            n= num % 10
+            result= result * 10 + n
+            num= num//10
+        return result == x
