@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/aggarwal-navya/Leetcode/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/aggarwal-navya/Leetcode/tree/master/0283-move-zeroes) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/aggarwal-navya/Leetcode/tree/master/0961-n-repeated-element-in-size-2n-array) |
+| [1390-four-divisors](https://github.com/aggarwal-navya/Leetcode/tree/master/1390-four-divisors) |
 ## Hash Table
 |  |
 | ------- |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/aggarwal-navya/Leetcode/tree/master/0412-fizz-buzz) |
 | [0507-perfect-number](https://github.com/aggarwal-navya/Leetcode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/aggarwal-navya/Leetcode/tree/master/0509-fibonacci-number) |
+| [1390-four-divisors](https://github.com/aggarwal-navya/Leetcode/tree/master/1390-four-divisors) |
 | [1440-convert-integer-to-the-sum-of-two-no-zero-integers](https://github.com/aggarwal-navya/Leetcode/tree/master/1440-convert-integer-to-the-sum-of-two-no-zero-integers) |
 | [3462-vowels-game-in-a-string](https://github.com/aggarwal-navya/Leetcode/tree/master/3462-vowels-game-in-a-string) |
 ## String
