@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/aggarwal-navya/Leetcode/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/aggarwal-navya/Leetcode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/aggarwal-navya/Leetcode/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/aggarwal-navya/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0412-fizz-buzz](https://github.com/aggarwal-navya/Leetcode/tree/master/0412-fizz-buzz) |
 | [3462-vowels-game-in-a-string](https://github.com/aggarwal-navya/Leetcode/tree/master/3462-vowels-game-in-a-string) |
 | [3872-find-most-frequent-vowel-and-consonant](https://github.com/aggarwal-navya/Leetcode/tree/master/3872-find-most-frequent-vowel-and-consonant) |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/aggarwal-navya/Leetcode/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/aggarwal-navya/Leetcode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/aggarwal-navya/Leetcode/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/aggarwal-navya/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 ## Binary Search
 |  |
 | ------- |
