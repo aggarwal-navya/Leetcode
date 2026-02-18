@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/aggarwal-navya/Leetcode/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/aggarwal-navya/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/aggarwal-navya/Leetcode/tree/master/0125-valid-palindrome) |
+| [0234-palindrome-linked-list](https://github.com/aggarwal-navya/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/aggarwal-navya/Leetcode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/aggarwal-navya/Leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/aggarwal-navya/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0234-palindrome-linked-list](https://github.com/aggarwal-navya/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0509-fibonacci-number](https://github.com/aggarwal-navya/Leetcode/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
@@ -175,4 +177,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/aggarwal-navya/Leetcode/tree/master/0219-contains-duplicate-ii) |
+## Linked List
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/aggarwal-navya/Leetcode/tree/master/0234-palindrome-linked-list) |
+## Stack
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/aggarwal-navya/Leetcode/tree/master/0234-palindrome-linked-list) |
 <!---LeetCode Topics End-->
