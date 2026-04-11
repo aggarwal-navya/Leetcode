@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1266-minimum-time-visiting-all-points](https://github.com/aggarwal-navya/Leetcode/tree/master/1266-minimum-time-visiting-all-points) |
 | [1390-four-divisors](https://github.com/aggarwal-navya/Leetcode/tree/master/1390-four-divisors) |
 | [1458-max-dot-product-of-two-subsequences](https://github.com/aggarwal-navya/Leetcode/tree/master/1458-max-dot-product-of-two-subsequences) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/aggarwal-navya/Leetcode/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1975-maximum-matrix-sum](https://github.com/aggarwal-navya/Leetcode/tree/master/1975-maximum-matrix-sum) |
 ## Hash Table
 |  |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/aggarwal-navya/Leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/aggarwal-navya/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/aggarwal-navya/Leetcode/tree/master/0961-n-repeated-element-in-size-2n-array) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/aggarwal-navya/Leetcode/tree/master/1679-max-number-of-k-sum-pairs) |
 | [3872-find-most-frequent-vowel-and-consonant](https://github.com/aggarwal-navya/Leetcode/tree/master/3872-find-most-frequent-vowel-and-consonant) |
 ## Math
 |  |
@@ -87,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/aggarwal-navya/Leetcode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/aggarwal-navya/Leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/aggarwal-navya/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/aggarwal-navya/Leetcode/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Binary Search
 |  |
 | ------- |
@@ -132,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/aggarwal-navya/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/aggarwal-navya/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/aggarwal-navya/Leetcode/tree/master/0217-contains-duplicate) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/aggarwal-navya/Leetcode/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Dynamic Programming
 |  |
 | ------- |
