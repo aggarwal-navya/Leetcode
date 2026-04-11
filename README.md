@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/aggarwal-navya/Leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/aggarwal-navya/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0283-move-zeroes](https://github.com/aggarwal-navya/Leetcode/tree/master/0283-move-zeroes) |
+| [0611-valid-triangle-number](https://github.com/aggarwal-navya/Leetcode/tree/master/0611-valid-triangle-number) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/aggarwal-navya/Leetcode/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [1266-minimum-time-visiting-all-points](https://github.com/aggarwal-navya/Leetcode/tree/master/1266-minimum-time-visiting-all-points) |
 | [1390-four-divisors](https://github.com/aggarwal-navya/Leetcode/tree/master/1390-four-divisors) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/aggarwal-navya/Leetcode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/aggarwal-navya/Leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/aggarwal-navya/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
+| [0611-valid-triangle-number](https://github.com/aggarwal-navya/Leetcode/tree/master/0611-valid-triangle-number) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/aggarwal-navya/Leetcode/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Binary Search
 |  |
@@ -97,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/aggarwal-navya/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0367-valid-perfect-square](https://github.com/aggarwal-navya/Leetcode/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/aggarwal-navya/Leetcode/tree/master/0374-guess-number-higher-or-lower) |
+| [0611-valid-triangle-number](https://github.com/aggarwal-navya/Leetcode/tree/master/0611-valid-triangle-number) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -135,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/aggarwal-navya/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/aggarwal-navya/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/aggarwal-navya/Leetcode/tree/master/0217-contains-duplicate) |
+| [0611-valid-triangle-number](https://github.com/aggarwal-navya/Leetcode/tree/master/0611-valid-triangle-number) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/aggarwal-navya/Leetcode/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Dynamic Programming
 |  |
@@ -169,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0611-valid-triangle-number](https://github.com/aggarwal-navya/Leetcode/tree/master/0611-valid-triangle-number) |
 | [1975-maximum-matrix-sum](https://github.com/aggarwal-navya/Leetcode/tree/master/1975-maximum-matrix-sum) |
 ## Matrix
 |  |
