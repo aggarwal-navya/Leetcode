@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/aggarwal-navya/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/aggarwal-navya/Leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/aggarwal-navya/Leetcode/tree/master/0219-contains-duplicate-ii) |
+| [0229-majority-element-ii](https://github.com/aggarwal-navya/Leetcode/tree/master/0229-majority-element-ii) |
 | [0283-move-zeroes](https://github.com/aggarwal-navya/Leetcode/tree/master/0283-move-zeroes) |
 | [0611-valid-triangle-number](https://github.com/aggarwal-navya/Leetcode/tree/master/0611-valid-triangle-number) |
 | [0905-sort-array-by-parity](https://github.com/aggarwal-navya/Leetcode/tree/master/0905-sort-array-by-parity) |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/aggarwal-navya/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/aggarwal-navya/Leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/aggarwal-navya/Leetcode/tree/master/0219-contains-duplicate-ii) |
+| [0229-majority-element-ii](https://github.com/aggarwal-navya/Leetcode/tree/master/0229-majority-element-ii) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/aggarwal-navya/Leetcode/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/aggarwal-navya/Leetcode/tree/master/1679-max-number-of-k-sum-pairs) |
 | [3872-find-most-frequent-vowel-and-consonant](https://github.com/aggarwal-navya/Leetcode/tree/master/3872-find-most-frequent-vowel-and-consonant) |
@@ -134,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/aggarwal-navya/Leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/aggarwal-navya/Leetcode/tree/master/0229-majority-element-ii) |
 | [3872-find-most-frequent-vowel-and-consonant](https://github.com/aggarwal-navya/Leetcode/tree/master/3872-find-most-frequent-vowel-and-consonant) |
 ## Sorting
 |  |
@@ -145,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/aggarwal-navya/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/aggarwal-navya/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/aggarwal-navya/Leetcode/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/aggarwal-navya/Leetcode/tree/master/0229-majority-element-ii) |
 | [0611-valid-triangle-number](https://github.com/aggarwal-navya/Leetcode/tree/master/0611-valid-triangle-number) |
 | [0905-sort-array-by-parity](https://github.com/aggarwal-navya/Leetcode/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/aggarwal-navya/Leetcode/tree/master/0922-sort-array-by-parity-ii) |
