@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1390-four-divisors](https://github.com/aggarwal-navya/Leetcode/tree/master/1390-four-divisors) |
 | [1458-max-dot-product-of-two-subsequences](https://github.com/aggarwal-navya/Leetcode/tree/master/1458-max-dot-product-of-two-subsequences) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/aggarwal-navya/Leetcode/tree/master/1679-max-number-of-k-sum-pairs) |
+| [1752-check-if-array-is-sorted-and-rotated](https://github.com/aggarwal-navya/Leetcode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1975-maximum-matrix-sum](https://github.com/aggarwal-navya/Leetcode/tree/master/1975-maximum-matrix-sum) |
 ## Hash Table
 |  |
